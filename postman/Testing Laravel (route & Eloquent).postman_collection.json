@@ -1,0 +1,46 @@
+{
+	"info": {
+		"_postman_id": "f1b698ca-69ba-4b7c-b013-8c12a9db11af",
+		"name": "Testing Laravel (route & Eloquent)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47796226",
+		"_collection_link": "https://muhammadabdulhayyu-3232252.postman.co/workspace/Muhammad-Abdul-Hayyu's-Workspac~0de7a747-243d-4ed6-81f8-8d7161c7ac94/collection/47796226-f1b698ca-69ba-4b7c-b013-8c12a9db11af?action=share&source=collection_link&creator=47796226"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/users",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
